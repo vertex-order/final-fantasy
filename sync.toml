@@ -23,12 +23,11 @@
 
 [subscribe.kit]
 repo = "vertex-order/kit"
-ref = "41568e06edd174de430c910b21687fdaf302ddfe"
+ref = "94bd4f694072545bffcb294c351fa13b0dc08b54"
 paths = [
   "sync.list.toml",
   "docs/subtitle.md",
   "docs/cache.md",
-  "docs/capture.md",
   "docs/data.md",
   "docs/components-kit.md",
   "docs/tooling.md",
@@ -69,8 +68,6 @@ paths = [
   "scripts/ssr-render.js",
   "scripts/ssr-lib.js",
   "scripts/sync.py",
-  "scripts/capture.py",
-  "scripts/capture-hook.py",
   "scripts/check-dedup-drift.py",
   "scripts/check-anchors.py",
   "scripts/js_literal.py",
